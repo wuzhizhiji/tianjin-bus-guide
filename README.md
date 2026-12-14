@@ -2,9 +2,9 @@
 
 > 一站式交互式天津公交旅游指南：用 **¥2 一票制高性价比巴士** 串起海河全景、老城厢早点、万国洋楼、千年杨柳青古镇、东疆看海与国家海洋博物馆。
 
-- **自定义域名（推荐）**：https://bus.kybe.shop/
-- **同站导航首页**：https://kybe.shop/
-- **姐妹篇（天津地铁沿线攻略）**：https://metro.kybe.shop/
+- **本站访问地址**：https://wuzhizhiji.github.io/tianjin-bus-guide/
+- **同站导航首页**：https://wuzhizhiji.github.io/kybe-home/
+- **姐妹篇（天津地铁沿线攻略）**：https://wuzhizhiji.github.io/tianjin-metro-guide/
 
 ---
 
